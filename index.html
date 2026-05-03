@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sultana | Hijabs d'Exception</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background-color: #fdfbf9; }
+        h1, .brand-font { font-family: 'Playfair Display', serif; }
+        .product-card:hover { transform: translateY(-5px); transition: 0.3s; }
+    </style>
+</head>
+<body>
+
+    <nav class="flex justify-between items-center p-6 bg-white shadow-sm sticky top-0 z-50">
+        <div class="brand-font text-3xl tracking-widest text-[#8e735b]">SULTANA</div>
+        <div class="relative">
+            <span class="bg-[#8e735b] text-white text-xs rounded-full px-2 py-1 absolute -top-2 -right-2">0</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+        </div>
+    </nav>
+
+    <header class="text-center py-16 px-4 bg-[#f4ece6]">
+        <h1 class="text-4xl md:text-5xl mb-4 text-[#4a3f35]">L'élégance du Hijab</h1>
+        <p class="text-gray-600 max-w-lg mx-auto">Découvrez nos collections exclusives. Qualité premium livrée chez vous dans les 58 wilayas.</p>
+        <button class="mt-8 bg-[#4a3f35] text-white px-8 py-3 rounded-full hover:bg-[#8e735b] transition">Voir la collection</button>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-8">
+        <h2 class="text-2xl font-semibold mb-8 border-b pb-2">Nos Incontournables</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="product-card bg-white p-4 rounded shadow-sm">
+                <div class="aspect-[3/4] bg-gray-200 mb-4 flex items-center justify-center text-gray-400">Photo bientôt disponible</div>
+                <h3 class="font-medium text-lg">Soie de Médine - Beige Sablé</h3>
+                <p class="text-[#8e735b] font-bold mt-1">2200 DA</p>
+                <button class="w-full mt-4 border border-[#8e735b] text-[#8e735b] py-2 rounded hover:bg-[#8e735b] hover:text-white transition">Ajouter au panier</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded shadow-sm">
+                <div class="aspect-[3/4] bg-gray-200 mb-4 flex items-center justify-center text-gray-400">Photo bientôt disponible</div>
+                <h3 class="font-medium text-lg">Mousseline Royale - Noir</h3>
+                <p class="text-[#8e735b] font-bold mt-1">1800 DA</p>
+                <button class="w-full mt-4 border border-[#8e735b] text-[#8e735b] py-2 rounded hover:bg-[#8e735b] hover:text-white transition">Ajouter au panier</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded shadow-sm">
+                <div class="aspect-[3/4] bg-gray-200 mb-4 flex items-center justify-center text-gray-400">Photo bientôt disponible</div>
+                <h3 class="font-medium text-lg">Jersey Premium - Gris Perle</h3>
+                <p class="text-[#8e735b] font-bold mt-1">1900 DA</p>
+                <button class="w-full mt-4 border border-[#8e735b] text-[#8e735b] py-2 rounded hover:bg-[#8e735b] hover:text-white transition">Ajouter au panier</button>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="bg-white p-8 max-w-4xl mx-auto my-12 rounded-lg shadow-lg">
+        <h2 class="text-2xl brand-font text-center mb-6">Finaliser votre commande</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div>
+                <p class="text-sm text-gray-500 mb-4 italic">Le paiement se fait en espèces à la réception de votre colis.</p>
+                <div class="flex items-center space-x-4 mb-4">
+                    <div class="bg-green-100 text-green-700 p-2 rounded">✓ Paiement à la livraison</div>
+                </div>
+            </div>
+            <form class="space-y-4">
+                <input type="text" placeholder="Nom et Prénom" class="w-full p-3 border rounded border-gray-200 focus:outline-[#8e735b]">
+                <input type="tel" placeholder="Numéro de téléphone" class="w-full p-3 border rounded border-gray-200 focus:outline-[#8e735b]">
+                <select class="w-full p-3 border rounded border-gray-200 focus:outline-[#8e735b]">
+                    <option>Sélectionnez votre Wilaya</option>
+                    <option>Alger</option>
+                    <option>Oran</option>
+                    <option>Constantine</option>
+                    </select>
+                <textarea placeholder="Adresse précise" class="w-full p-3 border rounded border-gray-200 focus:outline-[#8e735b]"></textarea>
+                <button class="w-full bg-[#8e735b] text-white py-4 rounded font-bold uppercase tracking-widest">Confirmer la commande</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="text-center py-8 text-gray-400 text-sm">
+        <p>© 2026 SULTANA ALGERIE - Livraison 58 Wilayas</p>
+    </footer>
+
+</body>
+</html>
